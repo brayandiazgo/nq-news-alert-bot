@@ -1,58 +1,31 @@
 {
-  "generated_at": "2026-12-04T14:16:24.304888-05:00",
+  "generated_at": "2026-12-06T23:02:05.890446-05:00",
   "source": "feed",
-  "data_until": "2026-12-04",
-  "rows_total": 106,
-  "rows_usd": 23,
+  "data_until": "2026-12-11",
+  "rows_total": 103,
+  "rows_usd": 28,
   "events": [
     {
-      "id": "2026-11-30T09:45:00-05:00|PMI",
-      "kind": "PMI",
-      "action": "WAIT",
-      "date": "2026-11-30",
-      "dt": "2026-11-30T09:45:00-05:00",
+      "id": "2026-12-09T14:00:00-05:00|FED_RATE",
+      "kind": "FED_RATE",
+      "action": "NO_TRADE",
+      "date": "2026-12-09",
+      "dt": "2026-12-09T14:00:00-05:00",
       "titles": [
-        "Chicago PMI"
+        "FOMC Statement"
       ]
     },
     {
-      "id": "2026-12-01T09:45:00-05:00|PMI",
-      "kind": "PMI",
-      "action": "WAIT",
-      "date": "2026-12-01",
-      "dt": "2026-12-01T09:45:00-05:00",
+      "id": "2026-12-10T08:30:00-05:00|CPI",
+      "kind": "CPI",
+      "action": "NO_TRADE",
+      "date": "2026-12-10",
+      "dt": "2026-12-10T08:30:00-05:00",
       "titles": [
-        "Final Manufacturing PMI"
-      ]
-    },
-    {
-      "id": "2026-12-01T10:00:00-05:00|PMI",
-      "kind": "PMI",
-      "action": "WAIT",
-      "date": "2026-12-01",
-      "dt": "2026-12-01T10:00:00-05:00",
-      "titles": [
-        "ISM Manufacturing PMI"
-      ]
-    },
-    {
-      "id": "2026-12-03T09:45:00-05:00|PMI",
-      "kind": "PMI",
-      "action": "WAIT",
-      "date": "2026-12-03",
-      "dt": "2026-12-03T09:45:00-05:00",
-      "titles": [
-        "Final Services PMI"
-      ]
-    },
-    {
-      "id": "2026-12-03T10:00:00-05:00|PMI",
-      "kind": "PMI",
-      "action": "WAIT",
-      "date": "2026-12-03",
-      "dt": "2026-12-03T10:00:00-05:00",
-      "titles": [
-        "ISM Services PMI"
+        "Core CPI m/m",
+        "Core CPI y/y",
+        "CPI m/m",
+        "CPI y/y"
       ]
     }
   ]
