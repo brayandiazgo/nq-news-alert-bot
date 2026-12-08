@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T18:54:03.417180-05:00",
+  "generated_at": "2026-12-08T16:59:04.672344-05:00",
   "source": "feed",
   "data_until": "2026-12-11",
-  "rows_total": 104,
-  "rows_usd": 28,
+  "rows_total": 105,
+  "rows_usd": 29,
   "events": [
     {
       "id": "2026-12-09T14:00:00-05:00|FED_RATE",
