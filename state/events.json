@@ -1,31 +1,30 @@
 {
-  "generated_at": "2026-12-11T22:30:59.508194-05:00",
+  "generated_at": "2026-12-14T05:30:35.572434-05:00",
   "source": "feed",
-  "data_until": "2026-12-11",
-  "rows_total": 103,
-  "rows_usd": 29,
+  "data_until": "2026-12-18",
+  "rows_total": 132,
+  "rows_usd": 31,
   "events": [
     {
-      "id": "2026-12-09T14:00:00-05:00|FED_RATE",
-      "kind": "FED_RATE",
+      "id": "2026-12-15T08:30:00-05:00|PPI",
+      "kind": "PPI",
       "action": "NO_TRADE",
-      "date": "2026-12-09",
-      "dt": "2026-12-09T14:00:00-05:00",
+      "date": "2026-12-15",
+      "dt": "2026-12-15T08:30:00-05:00",
       "titles": [
-        "FOMC Statement"
+        "Core PPI m/m",
+        "PPI m/m"
       ]
     },
     {
-      "id": "2026-12-10T08:30:00-05:00|CPI",
-      "kind": "CPI",
-      "action": "NO_TRADE",
-      "date": "2026-12-10",
-      "dt": "2026-12-10T08:30:00-05:00",
+      "id": "2026-12-16T09:45:00-05:00|PMI",
+      "kind": "PMI",
+      "action": "WAIT",
+      "date": "2026-12-16",
+      "dt": "2026-12-16T09:45:00-05:00",
       "titles": [
-        "Core CPI m/m",
-        "Core CPI y/y",
-        "CPI m/m",
-        "CPI y/y"
+        "Flash Manufacturing PMI",
+        "Flash Services PMI"
       ]
     }
   ]
